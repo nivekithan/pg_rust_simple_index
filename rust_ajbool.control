@@ -1,0 +1,6 @@
+comment = 'rust_ajbool:  Created by pgrx'
+default_version = '@CARGO_VERSION@'
+module_pathname = 'rust_ajbool'
+relocatable = false
+superuser = true
+trusted = false
